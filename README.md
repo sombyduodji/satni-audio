@@ -4,11 +4,13 @@ Optional audio for [Sátni FST](https://github.com/sombyduodji/satni-fst): spoke
 and the North Sámi voices Máhtte and Sunná. The app downloads only what the user asks for (one list, a word pack or a
 voice pack) and keeps it on the device.
 
-- `sanat.json`: index, `{"fi" | "nb" | "en": {"<meaning text>": ["sana/<file>.ogg", <seconds>, <rank>]}}`
+- `sanat.json`: index, `{"fi" | "nb" | "en": {"<meaning text>": ["sana/<file>.ogg", <seconds>, <rank>, <version>]}}`; `<version>` is the
+  first 6 hex digits of the MD5 of the clip file, so a fixed clip gets a new version
   (`<rank>`: frequency rank of the North Sámi word the meaning belongs to, used for the Top 1,000 / 3,000 / 10,000 packs)
 - `sana/`: Ogg Opus clips, named `<language>-<first 10 hex digits of the MD5 of the meaning text>.ogg`
 - `s/mahtte/`, `s/sunna/`: North Sámi words and phrases of the app's word lists, named
   `<first 10 hex digits of the MD5 of the North Sámi text>.ogg`; `s/packs.json` gives the number of clips and bytes
+  and, in `"v"`, the version (first 6 hex digits of the MD5) of each clip
 
 The texts are the first meanings of the most frequent North Sámi dictionary entries (GiellaLT dictionaries,
 CC BY 4.0). Every clip was checked with Whisper speech recognition before it was included; a clip whose
