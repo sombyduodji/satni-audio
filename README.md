@@ -26,6 +26,8 @@ transcript did not match its text was left out.
   from Resemble AI's Chatterbox, MIT). The voice is modelled on a
   [LibriVox recording](https://archive.org/details/salmelan_heinatalkoot_1509_librivox) read by Harri Tapani Ylilammi
   (public domain). The audio carries Resemble AI's inaudible Perth watermark.
+  Clips added since 26 December 2026 are made with [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) (OpenBMB, Apache 2.0)
+  in the same reader's voice; they don't carry that watermark.
 - **Norwegian:** [Piper](https://github.com/rhasspy/piper) voice `no_NO-talesyntese-medium` (rhasspy/piper-voices, MIT;
   trained on Språkbanken's talesyntese data, CC0).
 - **English:** Resemble AI's [Chatterbox](https://github.com/resemble-ai/chatterbox) (MIT), its built-in default voice.
